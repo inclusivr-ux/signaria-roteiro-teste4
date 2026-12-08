@@ -1,0 +1,464 @@
+{
+ "pirikito_neutro": {
+  "arquivo": "arte/pirikito_neutro.webp",
+  "w": 243,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/pirikito_poses.png"
+ },
+ "pirikito_acenando": {
+  "arquivo": "arte/pirikito_acenando.webp",
+  "w": 394,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/pirikito_poses.png"
+ },
+ "pirikito_rindo": {
+  "arquivo": "arte/pirikito_rindo.webp",
+  "w": 306,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/pirikito_poses.png"
+ },
+ "pirikito_surpreso": {
+  "arquivo": "arte/pirikito_surpreso.webp",
+  "w": 250,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/pirikito_poses.png"
+ },
+ "pirikito_bravo": {
+  "arquivo": "arte/pirikito_bravo.webp",
+  "w": 302,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/pirikito_poses.png"
+ },
+ "aia_neutra": {
+  "arquivo": "arte/aia_neutra.webp",
+  "w": 359,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/aia_busto.png"
+ },
+ "aia_sorrindo": {
+  "arquivo": "arte/aia_sorrindo.webp",
+  "w": 364,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/aia_busto.png"
+ },
+ "aia_surpresa": {
+  "arquivo": "arte/aia_surpresa.webp",
+  "w": 356,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/aia_busto.png"
+ },
+ "maria_neutra": {
+  "arquivo": "arte/maria_neutra.webp",
+  "w": 329,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/maria_quitanda_busto.png"
+ },
+ "maria_sorrindo": {
+  "arquivo": "arte/maria_sorrindo.webp",
+  "w": 356,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/maria_quitanda_busto.png"
+ },
+ "maria_surpresa": {
+  "arquivo": "arte/maria_surpresa.webp",
+  "w": 338,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/maria_quitanda_busto.png"
+ },
+ "padeiro_neutro": {
+  "arquivo": "arte/padeiro_neutro.webp",
+  "w": 311,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/padeiro_busto.png"
+ },
+ "padeiro_sorrindo": {
+  "arquivo": "arte/padeiro_sorrindo.webp",
+  "w": 313,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/padeiro_busto.png"
+ },
+ "padeiro_surpreso": {
+  "arquivo": "arte/padeiro_surpreso.webp",
+  "w": 312,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/padeiro_busto.png"
+ },
+ "joca_neutro": {
+  "arquivo": "arte/joca_neutro.webp",
+  "w": 356,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/joca_busto.png"
+ },
+ "joca_sorrindo": {
+  "arquivo": "arte/joca_sorrindo.webp",
+  "w": 359,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/joca_busto.png"
+ },
+ "joca_surpreso": {
+  "arquivo": "arte/joca_surpreso.webp",
+  "w": 340,
+  "h": 512,
+  "tipo": "icone",
+  "fonte": "arte_ia/joca_busto.png"
+ },
+ "lugar_praca": {
+  "arquivo": "arte/lugar_praca.webp",
+  "w": 337,
+  "h": 308,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "lugar_casa_aia": {
+  "arquivo": "arte/lugar_casa_aia.webp",
+  "w": 342,
+  "h": 301,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "lugar_feira": {
+  "arquivo": "arte/lugar_feira.webp",
+  "w": 346,
+  "h": 269,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "lugar_biblioteca": {
+  "arquivo": "arte/lugar_biblioteca.webp",
+  "w": 348,
+  "h": 313,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "lugar_escola": {
+  "arquivo": "arte/lugar_escola.webp",
+  "w": 348,
+  "h": 309,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "lugar_parque": {
+  "arquivo": "arte/lugar_parque.webp",
+  "w": 357,
+  "h": 289,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "lugar_prefeitura": {
+  "arquivo": "arte/lugar_prefeitura.webp",
+  "w": 365,
+  "h": 336,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "lugar_portao": {
+  "arquivo": "arte/lugar_portao.webp",
+  "w": 365,
+  "h": 292,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "lugar_floresta": {
+  "arquivo": "arte/lugar_floresta.webp",
+  "w": 346,
+  "h": 296,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "lugar_banca": {
+  "arquivo": "arte/lugar_banca.webp",
+  "w": 338,
+  "h": 265,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "lugar_padaria": {
+  "arquivo": "arte/lugar_padaria.webp",
+  "w": 353,
+  "h": 303,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "lugar_nevoa": {
+  "arquivo": "arte/lugar_nevoa.webp",
+  "w": 361,
+  "h": 286,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_lugares.png"
+ },
+ "obj_chave": {
+  "arquivo": "arte/obj_chave.webp",
+  "w": 412,
+  "h": 458,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_objetos.png"
+ },
+ "obj_livro": {
+  "arquivo": "arte/obj_livro.webp",
+  "w": 483,
+  "h": 429,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_objetos.png"
+ },
+ "obj_bola": {
+  "arquivo": "arte/obj_bola.webp",
+  "w": 409,
+  "h": 416,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_objetos.png"
+ },
+ "obj_chapeu": {
+  "arquivo": "arte/obj_chapeu.webp",
+  "w": 469,
+  "h": 467,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_objetos.png"
+ },
+ "obj_flor": {
+  "arquivo": "arte/obj_flor.webp",
+  "w": 401,
+  "h": 467,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_objetos.png"
+ },
+ "obj_pao": {
+  "arquivo": "arte/obj_pao.webp",
+  "w": 490,
+  "h": 444,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_objetos.png"
+ },
+ "obj_bolo": {
+  "arquivo": "arte/obj_bolo.webp",
+  "w": 480,
+  "h": 410,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_objetos.png"
+ },
+ "obj_cafe": {
+  "arquivo": "arte/obj_cafe.webp",
+  "w": 405,
+  "h": 472,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_objetos.png"
+ },
+ "obj_leite": {
+  "arquivo": "arte/obj_leite.webp",
+  "w": 277,
+  "h": 480,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_objetos.png"
+ },
+ "mapa_signaria": {
+  "arquivo": "arte/mapa_signaria.webp",
+  "w": 1024,
+  "h": 1536,
+  "tipo": "fundo",
+  "fonte": "arte_ia/mapa_signaria.png"
+ },
+ "cena_grupo_praca": {
+  "arquivo": "arte/cena_grupo_praca.webp",
+  "w": 1600,
+  "h": 900,
+  "tipo": "cena",
+  "fonte": "arte_ia/cena_grupo_praca.png"
+ },
+ "cena_mercado": {
+  "arquivo": "arte/cena_mercado.webp",
+  "w": 1600,
+  "h": 900,
+  "tipo": "cena",
+  "fonte": "arte_ia/cena_mercado.png"
+ },
+ "ui_cristal_cheio": {
+  "arquivo": "arte/ui_cristal_cheio.webp",
+  "w": 270,
+  "h": 309,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "ui_cristal_vazio": {
+  "arquivo": "arte/ui_cristal_vazio.webp",
+  "w": 191,
+  "h": 306,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "ui_estrela": {
+  "arquivo": "arte/ui_estrela.webp",
+  "w": 314,
+  "h": 287,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "ui_estrela_vazia": {
+  "arquivo": "arte/ui_estrela_vazia.webp",
+  "w": 293,
+  "h": 284,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "ui_cadeado": {
+  "arquivo": "arte/ui_cadeado.webp",
+  "w": 268,
+  "h": 320,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "ui_diario": {
+  "arquivo": "arte/ui_diario.webp",
+  "w": 346,
+  "h": 327,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "ui_espelho": {
+  "arquivo": "arte/ui_espelho.webp",
+  "w": 300,
+  "h": 341,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "ui_medalha": {
+  "arquivo": "arte/ui_medalha.webp",
+  "w": 230,
+  "h": 327,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "ui_bau": {
+  "arquivo": "arte/ui_bau.webp",
+  "w": 348,
+  "h": 301,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "ui_runa": {
+  "arquivo": "arte/ui_runa.webp",
+  "w": 293,
+  "h": 307,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "ui_mapa": {
+  "arquivo": "arte/ui_mapa.webp",
+  "w": 375,
+  "h": 306,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "ui_coracao": {
+  "arquivo": "arte/ui_coracao.webp",
+  "w": 314,
+  "h": 276,
+  "tipo": "icone",
+  "fonte": "arte_ia/icones_interface.png"
+ },
+ "placa_direita": {
+  "arquivo": "arte/placa_direita.webp",
+  "w": 376,
+  "h": 271,
+  "tipo": "icone",
+  "fonte": "arte_ia/placas_caminho.png"
+ },
+ "placa_esquerda": {
+  "arquivo": "arte/placa_esquerda.webp",
+  "w": 376,
+  "h": 270,
+  "tipo": "icone",
+  "fonte": "arte_ia/placas_caminho.png"
+ },
+ "placa_frente": {
+  "arquivo": "arte/placa_frente.webp",
+  "w": 374,
+  "h": 275,
+  "tipo": "icone",
+  "fonte": "arte_ia/placas_caminho.png"
+ },
+ "placa_parar": {
+  "arquivo": "arte/placa_parar.webp",
+  "w": 376,
+  "h": 280,
+  "tipo": "icone",
+  "fonte": "arte_ia/placas_caminho.png"
+ },
+ "fundo_portao": {
+  "arquivo": "arte/fundo_portao.webp",
+  "w": 1536,
+  "h": 1024,
+  "tipo": "fundo",
+  "fonte": "arte_ia/fundo_portao.png"
+ },
+ "fundo_padaria": {
+  "arquivo": "arte/fundo_padaria.webp",
+  "w": 1536,
+  "h": 1024,
+  "tipo": "fundo",
+  "fonte": "arte_ia/fundo_padaria.png"
+ },
+ "fundo_trilha": {
+  "arquivo": "arte/fundo_trilha.webp",
+  "w": 1536,
+  "h": 1024,
+  "tipo": "fundo",
+  "fonte": "arte_ia/fundo_trilha.png"
+ },
+ "fundo_clareira": {
+  "arquivo": "arte/fundo_clareira.webp",
+  "w": 1536,
+  "h": 1024,
+  "tipo": "fundo",
+  "fonte": "arte_ia/fundo_clareira.png"
+ },
+ "fundo_biblioteca": {
+  "arquivo": "arte/fundo_biblioteca.webp",
+  "w": 1536,
+  "h": 1024,
+  "tipo": "fundo",
+  "fonte": "arte_ia/fundo_biblioteca.png"
+ },
+ "textura_pergaminho": {
+  "arquivo": "arte/textura_pergaminho.webp",
+  "w": 1024,
+  "h": 1024,
+  "tipo": "fundo",
+  "fonte": "arte_ia/textura_pergaminho.png"
+ },
+ "fundo_casa_aia": {
+  "arquivo": "arte/fundo_casa_aia.webp",
+  "w": 1536,
+  "h": 1024,
+  "tipo": "fundo",
+  "fonte": "arte_ia/fundo_casa_aia.png"
+ },
+ "fundo_praca": {
+  "arquivo": "arte/fundo_praca.webp",
+  "w": 1536,
+  "h": 1024,
+  "tipo": "fundo",
+  "fonte": "arte_ia/fundo_praca.png"
+ },
+ "fundo_feira": {
+  "arquivo": "arte/fundo_feira.webp",
+  "w": 1536,
+  "h": 1024,
+  "tipo": "fundo",
+  "fonte": "arte_ia/fundo_feira.png"
+ }
+}
